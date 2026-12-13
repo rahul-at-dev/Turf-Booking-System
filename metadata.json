@@ -1,0 +1,6 @@
+{
+  "name": "Tom & Jerry Sports Arena",
+  "description": "Book indoor box cricket and 5v5 futsal turf slots, split payments with your team, and access offline QR entry passes at Tom & Jerry Sports Arena, Pallipalayam, Erode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
